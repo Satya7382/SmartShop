@@ -1,0 +1,17 @@
+{
+  "name": "smartshop",
+  "version": "1.0.0",
+  "description": "SmartShop - Real-time local shop discovery and inventory visibility platform",
+  "scripts": {
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "install": "npm run install:backend && npm run install:frontend",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run dev",
+    "start": "cd backend && npm start",
+    "dev": "cd backend && npm run dev"
+  },
+  "keywords": ["mern", "local-shops", "inventory", "geolocation"],
+  "author": "",
+  "license": "ISC"
+}
